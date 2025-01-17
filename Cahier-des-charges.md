@@ -8,6 +8,7 @@
 
 - **David Grunenwald** - [david.grunenwald@he-arc.ch](mailto:david.grunenwald@he-arc.ch)
 - **Rajinth Ravindranathan** - [rajinth.ravindranathan@he-arc.ch](mailto:rajinth.ravindranathan@he-arc.ch)
+- **Hernandez Sompare Abraham Ricardo** - [abraham.hernandezsompare@he-arc.ch](mailto:abraham.hernandezsompare@he-arc.ch)
 
 ## Contexte du projet
 Ce projet s'inscrit dans le cadre du cours *Développement web II*. Nous avons l'opportunité de développer une application web de notre choix. L'application que nous proposons, intitulée **Mind Vs Wild**, est un quiz de culture générale guidée sur le principe du type de jeu _Battle Royale_.
