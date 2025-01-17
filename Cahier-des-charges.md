@@ -38,7 +38,7 @@ Ce projet nous offre l'occasion de renforcer nos compétences en développement 
 - Frontend réalisé avec VueJS + Quasar.
 
 ## Délais à respecter
-- **Jeudi 06.03.2025* : Rendu intermédiaire. 
+- **Jeudi 06.03.2025** : Rendu intermédiaire. 
 - **Jeudi 17.04.2025 avant 8h15** : Présentation finale. 
 
 ## Références (état de l’art)
