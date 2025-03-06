@@ -1,0 +1,1 @@
+[Maquette](https://www.figma.com/design/6PcnOSiBgM45y5x3arMWdO/Mind-vs-Wild?node-id=0-1&m=dev&t=FAxNfxpGeq3ymFLD-1)
